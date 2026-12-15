@@ -6,6 +6,11 @@
       "description": "Keep Node.js types compatible with the extension host minimum.",
       "matchPackageNames": ["@types/node"],
       "allowedVersions": ">=24 <25"
+    },
+    {
+      "description": "Keep VS Code types within the minimum supported API version.",
+      "matchPackageNames": ["@types/vscode"],
+      "allowedVersions": "<=1.110"
     }
   ]
 }
