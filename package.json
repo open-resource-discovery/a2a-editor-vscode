@@ -46,7 +46,7 @@
         {
           "id": "a2a-agent-explorer",
           "title": "A2A Editor",
-          "icon": "resources/a2a-icon.svg"
+          "icon": "resources/a2a-activity-icon.png"
         }
       ]
     },
@@ -55,7 +55,8 @@
         {
           "type": "webview",
           "id": "a2aAgentCard.sidebarView",
-          "name": "A2A Editor"
+          "name": "A2A Editor",
+          "icon": "resources/a2a-activity-icon.png"
         }
       ]
     },
