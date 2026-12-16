@@ -59,7 +59,7 @@ export class AgentCardEditorProvider implements vscode.CustomTextEditorProvider 
             isWebviewUpdate = true;
             const edit = new vscode.WorkspaceEdit();
             edit.replace(document.uri, new vscode.Range(0, 0, document.lineCount, 0), newContent);
-            vscode.workspace.applyEdit(edit).finally(() => {
+            Promise.resolve(vscode.workspace.applyEdit(edit)).finally(() => {
               isWebviewUpdate = false;
             });
             break;
